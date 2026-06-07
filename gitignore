@@ -1,0 +1,45 @@
+# ==========================================
+# 1. React / Node.js 相關排除 (Frontend)
+# ==========================================
+**/node_modules/
+**/build/
+**/dist/
+**/.pnpm-store/
+**/.yarn/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ==========================================
+# 2. Java / Maven / Gradle 相關排除 (Backend)
+# ==========================================
+**/target/
+**/.gradle/
+**/build/
+**/*.class
+**/*.war
+**/*.ear
+**/*.jar
+
+# ==========================================
+# 3. 系統與編輯器快取 (VS Code / macOS / Windows)
+# ==========================================
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+.DS_Store
+Thumbs.db
+
+# ==========================================
+# 4. 機密與敏感資料排除 (環境變數、私鑰、金鑰)
+# ==========================================
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+**/.ssh/
+
+# 如果有包含本機資料庫密碼的 properties 檔，可以手動在此排除，例如：
+# **/application-local.properties
